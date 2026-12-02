@@ -54,25 +54,26 @@ export default function App() {
   return (
     <div className="app">
       <aside className="panel">
-        <header>
-          <h1>🧭 원주 여행플래너</h1>
-          <p>권역과 테마를 고르면 가까운 곳부터 추천해요</p>
-        </header>
+        <div className="filter-bar">
+          <header>
+            <h1>🧭 원주 여행플래너</h1>
+            <p>권역과 테마를 고르면 가까운 곳부터 추천해요</p>
+          </header>
 
-        <section>
-          <h2>어디 근처?</h2>
-          <div className="chips">
+          <section>
+            <h2>어디 근처?</h2>
+            <div className="chips">
             {regions.map((r) => (
               <button key={r.code} className={r.code === region ? 'on' : ''} onClick={() => setRegion(r.code)}>
                 {r.name}
               </button>
             ))}
           </div>
-        </section>
+          </section>
 
-        <section>
-          <h2>무엇을?</h2>
-          <div className="chips">
+          <section>
+            <h2>무엇을?</h2>
+            <div className="chips">
             <button className={category === '' ? 'on' : ''} onClick={() => setCategory('')}>
               전체
             </button>
@@ -82,15 +83,16 @@ export default function App() {
               </button>
             ))}
           </div>
-        </section>
+          </section>
 
-        <nav className="tabs">
-          {SORTS.map((s) => (
-            <button key={s.code} className={s.code === sort ? 'on' : ''} onClick={() => setSort(s.code)}>
-              {s.name}
-            </button>
-          ))}
-        </nav>
+          <nav className="tabs">
+            {SORTS.map((s) => (
+              <button key={s.code} className={s.code === sort ? 'on' : ''} onClick={() => setSort(s.code)}>
+                {s.name}
+              </button>
+            ))}
+          </nav>
+        </div>
 
         <div className="results">
           {status === 'loading' && <p className="empty">불러오는 중…</p>}

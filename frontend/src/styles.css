@@ -48,6 +48,12 @@ button {
   min-height: 0;
 }
 
+.filter-bar {
+  flex: none;
+  background: var(--panel);
+  z-index: 2;
+}
+
 .panel header {
   padding: 20px 20px 8px;
 }
@@ -324,40 +330,101 @@ button {
   opacity: 0.85;
 }
 
-/* 모바일: 위 지도, 아래 패널 */
+/* 모바일: 위 지도, 아래 고정 필터 + 독립 스크롤 목록 */
 @media (max-width: 767px) {
   .app {
-    grid-template-columns: 1fr;
-    grid-template-rows: 40vh 1fr;
+    height: 100vh;
+    height: 100dvh;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: min(32vh, max(0px, calc(66.666vh - 160px))) minmax(0, 1fr);
+    grid-template-rows: min(32dvh, max(0px, calc(66.666dvh - 160px))) minmax(0, 1fr);
+    overflow: hidden;
   }
 
   .map-area {
     grid-row: 1;
+    min-height: 0;
+    min-width: 0;
+    overflow: hidden;
   }
 
   .panel {
     grid-row: 2;
+    min-width: 0;
     border-right: none;
     border-top: 1px solid var(--line);
-    overflow-y: auto; /* 모바일은 패널 전체가 스크롤 */
+    overflow: hidden;
   }
 
-  .results {
+  .filter-bar {
     flex: none;
-    overflow: visible;
+    min-width: 0;
+    box-shadow: 0 3px 8px rgba(31, 36, 33, 0.06);
   }
 
   .panel header {
-    padding: 14px 16px 4px;
+    padding: 6px 12px 2px;
   }
 
-  .panel section,
-  .results {
-    padding-left: 16px;
-    padding-right: 16px;
+  .panel h1 {
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .panel header p {
+    display: none;
+  }
+
+  .panel section {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    padding: 3px 12px;
+  }
+
+  .panel h2 {
+    flex: 0 0 58px;
+    margin: 0;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .chips {
+    flex: 1;
+    min-width: 0;
+    flex-wrap: nowrap;
+    gap: 5px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    padding-bottom: 2px;
+  }
+
+  .chips button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 5px 9px;
+    font-size: 12px;
+    line-height: 18px;
   }
 
   .tabs {
-    margin: 8px 16px 0;
+    margin: 2px 12px 0;
+  }
+
+  .tabs button {
+    padding: 5px 0;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .results {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    padding: 8px 12px 12px;
   }
 }
