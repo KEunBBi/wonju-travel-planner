@@ -1,0 +1,26 @@
+[
+  {
+    "code": "nature",
+    "name": "자연·경관"
+  },
+  {
+    "code": "culture",
+    "name": "문화·역사"
+  },
+  {
+    "code": "food",
+    "name": "맛집"
+  },
+  {
+    "code": "activity",
+    "name": "체험·액티비티"
+  },
+  {
+    "code": "cafe",
+    "name": "카페·디저트"
+  },
+  {
+    "code": "photo",
+    "name": "사진 명소"
+  }
+]

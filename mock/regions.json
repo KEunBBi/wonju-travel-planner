@@ -1,0 +1,32 @@
+[
+  {
+    "code": "ganhyeon",
+    "name": "간현·서원주권",
+    "centerLat": 37.376266,
+    "centerLng": 127.830874
+  },
+  {
+    "code": "innovation",
+    "name": "혁신도시·행구권",
+    "centerLat": 37.33938,
+    "centerLng": 127.986557
+  },
+  {
+    "code": "sillim",
+    "name": "신림·남부권",
+    "centerLat": 37.264457,
+    "centerLng": 128.037607
+  },
+  {
+    "code": "downtown",
+    "name": "원주도심·중앙권",
+    "centerLat": 37.339236,
+    "centerLng": 127.949694
+  },
+  {
+    "code": "chiaksan",
+    "name": "치악산·북부권",
+    "centerLat": 37.397971,
+    "centerLng": 128.008014
+  }
+]
