@@ -7,14 +7,14 @@ id,name,lat,lng,region,category,rating,rating_count,stay_minutes,address,source_
 6,섬강 대덕수변생태공원,37.412086,127.941525,chiaksan,nature,4.3,43,60,강원특별자치도 원주시 호저면 대덕리 972,https://www.wonju.go.kr/tour/index.do,
 7,뮤지엄 산,37.415333,127.823409,ganhyeon,culture,4.5,5779,150,강원특별자치도 원주시 지정면 오크밸리2길 260,http://www.museumsan.org/,/images/7.jpg
 8,구룡사,37.399567,128.049665,chiaksan,culture,4.4,1630,90,강원특별자치도 원주시 소초면 구룡사로 500,http://www.guryongsa.or.kr/,/images/8.jpg
-9,박경리문학공원,37.322764,127.959728,innovation,culture,4.3,746,60,강원특별자치도 원주시 토지길 1,https://www.wonju.go.kr/tour/index.do,/images/9.jpg
+9,박경리문학공원,37.322764,127.959728,downtown,culture,4.3,746,60,강원특별자치도 원주시 토지길 1,https://www.wonju.go.kr/tour/index.do,/images/9.jpg
 10,원주시역사박물관,37.343062,127.966416,downtown,culture,4.1,299,60,강원특별자치도 원주시 봉산로 134,https://whm.wonju.go.kr/whm/main.php,
 11,고판화박물관,37.257438,128.128030,sillim,culture,4.3,87,60,강원특별자치도 원주시 신림면 물안길 62,http://www.gopanhwa.com/museum/,
 12,빙하미술관,37.393692,127.789132,ganhyeon,culture,3.9,30,90,강원특별자치도 원주시 지정면 구재로 66,https://www.gmoa.kr/,
-13,까치둥지,37.336918,127.956146,innovation,food,4.3,2064,60,강원특별자치도 원주시 치악로 1731,https://simsim.tistory.com/775,
+13,까치둥지,37.336918,127.956146,downtown,food,4.3,2064,60,강원특별자치도 원주시 치악로 1731,https://simsim.tistory.com/775,
 14,원주복추어탕,37.339146,127.956638,downtown,food,4.2,318,60,강원특별자치도 원주시 개운로 53,https://www.wonju.go.kr/tour/sub.do?key=5612,
-15,신촌막국수,37.305414,127.976060,sillim,food,4.1,1104,60,강원특별자치도 원주시 치악로 1325-12,https://www.wonju.go.kr/tour/sub.do?key=5612,
-16,박가네추어탕,37.325024,127.922606,ganhyeon,food,4.3,276,60,강원특별자치도 원주시 지니기길 11,http://원주박가네추어탕.kr/,
+15,신촌막국수,37.305414,127.976060,innovation,food,4.1,1104,60,강원특별자치도 원주시 치악로 1325-12,https://www.wonju.go.kr/tour/sub.do?key=5612,
+16,박가네추어탕,37.325024,127.922606,downtown,food,4.3,276,60,강원특별자치도 원주시 지니기길 11,http://원주박가네추어탕.kr/,
 17,이레담막국수,37.363051,127.937788,downtown,food,4.3,310,60,강원특별자치도 원주시 북원로2425번길 48,https://www.wonju.go.kr/tour/sub.do?key=5612,
 18,오가네막국수,37.365490,127.831889,ganhyeon,food,4.2,189,60,강원특별자치도 원주시 지정면 소금산길 36,https://www.wonju.go.kr/tour/sub.do?key=5612,
 19,소금산 출렁다리,37.364586,127.833990,ganhyeon,activity,4.2,7124,120,강원특별자치도 원주시 지정면 소금산길 12,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/19.jpg
