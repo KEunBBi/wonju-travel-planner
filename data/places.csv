@@ -1,37 +1,37 @@
 id,name,lat,lng,region,category,rating,rating_count,stay_minutes,address,source_url,image_url
-1,치악산국립공원,37.395833,128.050556,chiaksan,nature,4.5,664,180,강원특별자치도 원주시 소초면 무쇠점2길 26,http://www.knps.or.kr/chiak,/images/1.jpg
-2,반계리 은행나무,37.294212,127.788453,ganhyeon,nature,4.5,1301,45,강원특별자치도 원주시 문막읍 반계리 1496-1,https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_2_0&ccbaCpno=1363201670000,/images/2.jpg
-3,동화마을수목원,37.326815,127.839412,ganhyeon,nature,4.5,392,90,강원특별자치도 원주시 문막읍 동화골길 170,https://www.wonju.go.kr/tour/index.do,
-4,국립백운산자연휴양림,37.272145,127.962840,sillim,nature,4.4,148,120,강원특별자치도 원주시 판부면 백운산길 171,https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0223,
-5,운곡 솔바람숲길,37.351240,128.012450,innovation,nature,4.5,53,90,강원특별자치도 원주시 행구동 344-2,https://www.wonju.go.kr/tour/index.do,
-6,섬강 대덕수변생태공원,37.431520,127.912680,chiaksan,nature,4.3,43,60,강원특별자치도 원주시 호저면 대덕리 972,https://www.wonju.go.kr/tour/index.do,
-7,뮤지엄 산,37.415830,127.823610,ganhyeon,culture,4.5,5779,150,강원특별자치도 원주시 지정면 오크밸리2길 260,http://www.museumsan.org/,/images/7.jpg
-8,구룡사,37.396112,128.050278,chiaksan,culture,4.4,1630,90,강원특별자치도 원주시 소초면 구룡사로 500,http://www.guryongsa.or.kr/,/images/8.jpg
-9,박경리문학공원,37.324810,127.953210,innovation,culture,4.3,746,60,강원특별자치도 원주시 토지길 1,https://www.wonju.go.kr/tour/index.do,/images/9.jpg
-10,원주시역사박물관,37.342180,127.965420,downtown,culture,4.1,299,60,강원특별자치도 원주시 봉산로 134,https://whm.wonju.go.kr/whm/main.php,
-11,고판화박물관,37.235410,128.112840,sillim,culture,4.3,87,60,강원특별자치도 원주시 신림면 물안길 62,http://www.gopanhwa.com/museum/,
-12,빙하미술관,37.398240,127.848120,ganhyeon,culture,3.9,30,90,강원특별자치도 원주시 지정면 구재로 66,https://www.gmoa.kr/,
-13,까치둥지,37.326450,127.961230,innovation,food,4.3,2064,60,강원특별자치도 원주시 치악로 1731,https://simsim.tistory.com/775,
-14,원주복추어탕,37.332810,127.951420,downtown,food,4.2,318,60,강원특별자치도 원주시 개운로 53,https://www.wonju.go.kr/tour/sub.do?key=5612,
-15,신촌막국수,37.295420,127.984120,sillim,food,4.1,1104,60,강원특별자치도 원주시 판부면 치악로 1325-16,https://www.wonju.go.kr/tour/sub.do?key=5612,
-16,박가네추어탕,37.361240,127.882150,ganhyeon,food,4.3,276,60,강원특별자치도 원주시 지정면 지니기길 11,http://원주박가네추어탕.kr/,
-17,이레담막국수,37.345820,127.928410,downtown,food,4.3,310,60,강원특별자치도 원주시 북원로2425번길 48,https://www.wonju.go.kr/tour/sub.do?key=5612,
-18,오가네막국수,37.364120,127.834510,ganhyeon,food,4.2,189,60,강원특별자치도 원주시 지정면 소금산길 36,https://www.wonju.go.kr/tour/sub.do?key=5612,
-19,소금산 출렁다리,37.363890,127.832780,ganhyeon,activity,4.2,7124,120,강원특별자치도 원주시 지정면 소금산길 12,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/19.jpg
-20,소금산그랜드밸리 케이블카,37.365210,127.835120,ganhyeon,activity,4.4,114,90,강원특별자치도 원주시 지정면 지정로 317,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/20.jpg
-21,원주 한지테마파크,37.334120,127.934810,downtown,activity,4.2,671,90,강원특별자치도 원주시 한지공원길 151,https://www.hanjipark.com/,
-22,바운스 슈퍼파크 원주오크밸리센터,37.408520,127.812450,ganhyeon,activity,4.6,36,120,강원특별자치도 원주시 지정면 오크밸리1길 66,https://www.vaunce.co.kr/,
-23,오크밸리스노우파크,37.404120,127.808420,ganhyeon,activity,4.1,1836,180,강원특별자치도 원주시 지정면 판대리 산1-1,http://www.oakvalley.co.kr/,/images/23.jpg
-24,피노키오자연휴양림,37.258410,128.145210,sillim,activity,4.5,50,120,강원특별자치도 원주시 신림면 소야1길 72,https://pinocchioforest.modoo.at/?link=arf7tvag,
-25,스톤크릭,37.421540,127.836410,ganhyeon,cafe,4.4,549,60,강원특별자치도 원주시 지정면 지정로 1101,http://www.instagram.com/stonecreek_ae32,
-26,사운드 오브 사일런스,37.408920,127.841250,ganhyeon,cafe,4.4,173,60,강원특별자치도 원주시 지정면 지정로 912,https://www.wonju.go.kr/tour/index.do,
-27,베이커리궁,37.348920,127.994120,innovation,cafe,4.2,702,60,강원특별자치도 원주시 행구로 307,https://redtable.global/ko/food/362836,
-28,허니포레스트,37.291240,127.942180,sillim,cafe,4.3,398,60,강원특별자치도 원주시 판부면 서곡길 227,https://www.wonju.go.kr/tour/index.do,
-29,르 브레노,37.341250,127.968410,downtown,cafe,4.3,343,60,강원특별자치도 원주시 봉산동 927-1,https://www.wonju.go.kr/tour/index.do,
-30,사진정원,37.368420,128.018540,chiaksan,cafe,4.2,242,60,강원특별자치도 원주시 소초면 황골로 426,https://www.wonju.go.kr/tour/index.do,
-31,용소막성당,37.234120,128.078450,sillim,photo,4.6,521,45,강원특별자치도 원주시 신림면 구학산로 1857,http://www.wjcatholic.or.kr/shrine/view?ca=%EC%9A%A9%EC%86%8C%EB%A7%89,/images/31.jpg
-32,소금산 울렁다리,37.361240,127.828450,ganhyeon,photo,4.7,86,60,강원특별자치도 원주시 지정면 소금산길 14,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/32.jpg
-33,소금산 스카이타워,37.362150,127.830120,ganhyeon,photo,4.5,63,45,강원특별자치도 원주시 지정면 소금산길 168,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/33.jpg
-34,소금잔도,37.362840,127.831450,ganhyeon,photo,4.6,22,45,강원특별자치도 원주시 지정면 간현리 산116-1,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/34.jpg
-35,반곡역사관,37.332450,127.994210,innovation,photo,4.2,36,45,강원특별자치도 원주시 반곡관설동 821-3,https://www.wonju.go.kr/tour/index.do,
-36,꽃밭머리,37.352410,128.004120,innovation,photo,4.0,318,60,강원특별자치도 원주시 행구동 277-11,https://www.wonju.go.kr/tour/index.do,
+1,치악산국립공원,37.414042,128.050385,chiaksan,nature,4.5,664,180,강원특별자치도 원주시 소초면 무쇠점2길 26,http://www.knps.or.kr/chiak,/images/1.jpg
+2,반계리 은행나무,37.293835,127.788955,ganhyeon,nature,4.5,1301,45,강원특별자치도 원주시 문막읍 반계리 1496-1,https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_2_0&ccbaCpno=1363201670000,/images/2.jpg
+3,동화마을수목원,37.315178,127.855322,ganhyeon,nature,4.5,392,90,강원특별자치도 원주시 문막읍 동화골길 170,https://www.wonju.go.kr/tour/index.do,
+4,국립백운산자연휴양림,37.266280,127.940938,sillim,nature,4.4,148,120,강원특별자치도 원주시 판부면 백운산길 171,https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0223,
+5,운곡 솔바람숲길,37.357251,128.012302,innovation,nature,4.5,53,90,강원특별자치도 원주시 행구동 344-2,https://www.wonju.go.kr/tour/index.do,
+6,섬강 대덕수변생태공원,37.412086,127.941525,chiaksan,nature,4.3,43,60,강원특별자치도 원주시 호저면 대덕리 972,https://www.wonju.go.kr/tour/index.do,
+7,뮤지엄 산,37.415333,127.823409,ganhyeon,culture,4.5,5779,150,강원특별자치도 원주시 지정면 오크밸리2길 260,http://www.museumsan.org/,/images/7.jpg
+8,구룡사,37.399567,128.049665,chiaksan,culture,4.4,1630,90,강원특별자치도 원주시 소초면 구룡사로 500,http://www.guryongsa.or.kr/,/images/8.jpg
+9,박경리문학공원,37.322764,127.959728,innovation,culture,4.3,746,60,강원특별자치도 원주시 토지길 1,https://www.wonju.go.kr/tour/index.do,/images/9.jpg
+10,원주시역사박물관,37.343062,127.966416,downtown,culture,4.1,299,60,강원특별자치도 원주시 봉산로 134,https://whm.wonju.go.kr/whm/main.php,
+11,고판화박물관,37.257438,128.128030,sillim,culture,4.3,87,60,강원특별자치도 원주시 신림면 물안길 62,http://www.gopanhwa.com/museum/,
+12,빙하미술관,37.393692,127.789132,ganhyeon,culture,3.9,30,90,강원특별자치도 원주시 지정면 구재로 66,https://www.gmoa.kr/,
+13,까치둥지,37.336918,127.956146,innovation,food,4.3,2064,60,강원특별자치도 원주시 치악로 1731,https://simsim.tistory.com/775,
+14,원주복추어탕,37.339146,127.956638,downtown,food,4.2,318,60,강원특별자치도 원주시 개운로 53,https://www.wonju.go.kr/tour/sub.do?key=5612,
+15,신촌막국수,37.305414,127.976060,sillim,food,4.1,1104,60,강원특별자치도 원주시 치악로 1325-12,https://www.wonju.go.kr/tour/sub.do?key=5612,
+16,박가네추어탕,37.325024,127.922606,ganhyeon,food,4.3,276,60,강원특별자치도 원주시 지니기길 11,http://원주박가네추어탕.kr/,
+17,이레담막국수,37.363051,127.937788,downtown,food,4.3,310,60,강원특별자치도 원주시 북원로2425번길 48,https://www.wonju.go.kr/tour/sub.do?key=5612,
+18,오가네막국수,37.365490,127.831889,ganhyeon,food,4.2,189,60,강원특별자치도 원주시 지정면 소금산길 36,https://www.wonju.go.kr/tour/sub.do?key=5612,
+19,소금산 출렁다리,37.364586,127.833990,ganhyeon,activity,4.2,7124,120,강원특별자치도 원주시 지정면 소금산길 12,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/19.jpg
+20,소금산그랜드밸리 케이블카,37.362811,127.835025,ganhyeon,activity,4.4,114,90,강원특별자치도 원주시 지정면 지정로 317,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/20.jpg
+21,원주 한지테마파크,37.334376,127.935396,downtown,activity,4.2,671,90,강원특별자치도 원주시 한지공원길 151,https://www.hanjipark.com/,
+22,바운스 슈퍼파크 원주오크밸리센터,37.434324,127.817513,ganhyeon,activity,4.6,36,120,강원특별자치도 원주시 지정면 오크밸리1길 66,https://www.vaunce.co.kr/,
+23,오크밸리스노우파크,37.406711,127.814186,ganhyeon,activity,4.1,1836,180,강원특별자치도 원주시 지정면 판대리 577-2,http://www.oakvalley.co.kr/,/images/23.jpg
+24,피노키오자연휴양림,37.259889,128.163845,sillim,activity,4.5,50,120,강원특별자치도 원주시 신림면 소야1길 72,https://pinocchioforest.modoo.at/?link=arf7tvag,
+25,스톤크릭,37.370661,127.796490,ganhyeon,cafe,4.4,549,60,강원특별자치도 원주시 지정면 지정로 1101,http://www.instagram.com/stonecreek_ae32,
+26,사운드 오브 사일런스,37.358539,127.801412,ganhyeon,cafe,4.4,173,60,강원특별자치도 원주시 지정면 지정로 912,https://www.wonju.go.kr/tour/index.do,
+27,베이커리궁,37.343614,127.989862,innovation,cafe,4.2,702,60,강원특별자치도 원주시 행구로 307,https://redtable.global/ko/food/362836,
+28,허니포레스트,37.300104,127.944636,sillim,cafe,4.3,398,60,강원특별자치도 원주시 판부면 서곡길 227,https://www.wonju.go.kr/tour/index.do,
+29,르 브레노,37.343663,127.963171,downtown,cafe,4.3,343,60,강원특별자치도 원주시 봉산동 927-1,https://www.wonju.go.kr/tour/index.do,
+30,사진정원,37.364712,128.006525,chiaksan,cafe,4.2,242,60,강원특별자치도 원주시 소초면 황골로 426,https://www.wonju.go.kr/tour/index.do,
+31,용소막성당,37.212203,128.087172,sillim,photo,4.6,521,45,강원특별자치도 원주시 신림면 구학산로 1857,http://www.wjcatholic.or.kr/shrine/view?ca=%EC%9A%A9%EC%86%8C%EB%A7%89,/images/31.jpg
+32,소금산 울렁다리,37.364644,127.833658,ganhyeon,photo,4.7,86,60,강원특별자치도 원주시 지정면 소금산길 14,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/32.jpg
+33,소금산 스카이타워,37.367142,127.818999,ganhyeon,photo,4.5,63,45,강원특별자치도 원주시 지정면 소금산길 168,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/33.jpg
+34,소금잔도,37.367142,127.818999,ganhyeon,photo,4.6,22,45,강원특별자치도 원주시 지정면 간현리 산116-1,https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do,/images/34.jpg
+35,반곡역사관,37.298962,127.974126,innovation,photo,4.2,36,45,강원특별자치도 원주시 반곡관설동 821-3,https://www.wonju.go.kr/tour/index.do,
+36,꽃밭머리,37.348559,128.014408,innovation,photo,4.0,318,60,강원특별자치도 원주시 행구동 277-11,https://www.wonju.go.kr/tour/index.do,
