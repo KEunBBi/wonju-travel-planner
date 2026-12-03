@@ -12,7 +12,7 @@
     "address": "강원특별자치도 원주시 지정면 소금산길 14",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
     "imageUrl": "",
-    "distanceKm": 1.7
+    "distanceKm": 1.5
   },
   {
     "id": 34,
@@ -27,7 +27,7 @@
     "address": "강원특별자치도 원주시 지정면 간현리 산116-1",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
     "imageUrl": "",
-    "distanceKm": 1.5
+    "distanceKm": 1.3
   },
   {
     "id": 33,
@@ -42,7 +42,7 @@
     "address": "강원특별자치도 원주시 지정면 소금산길 168",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
     "imageUrl": "",
-    "distanceKm": 1.6
+    "distanceKm": 1.4
   },
   {
     "id": 20,
@@ -57,22 +57,7 @@
     "address": "강원특별자치도 원주시 지정면 지정로 317",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
     "imageUrl": "",
-    "distanceKm": 1.3
-  },
-  {
-    "id": 19,
-    "name": "소금산 출렁다리",
-    "lat": 37.36389,
-    "lng": 127.83278,
-    "region": "ganhyeon",
-    "category": "activity",
-    "rating": 4.2,
-    "ratingCount": 7124,
-    "stayMinutes": 120,
-    "address": "강원특별자치도 원주시 지정면 소금산길 12",
-    "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
-    "imageUrl": "",
-    "distanceKm": 1.4
+    "distanceKm": 1.1
   },
   {
     "id": 18,
@@ -87,7 +72,22 @@
     "address": "강원특별자치도 원주시 지정면 소금산길 36",
     "sourceUrl": "https://www.wonju.go.kr/tour/sub.do?key=5612",
     "imageUrl": "",
-    "distanceKm": 1.4
+    "distanceKm": 1.2
+  },
+  {
+    "id": 19,
+    "name": "소금산 출렁다리",
+    "lat": 37.36389,
+    "lng": 127.83278,
+    "region": "ganhyeon",
+    "category": "activity",
+    "rating": 4.2,
+    "ratingCount": 7124,
+    "stayMinutes": 120,
+    "address": "강원특별자치도 원주시 지정면 소금산길 12",
+    "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
+    "imageUrl": "/images/19.jpg",
+    "distanceKm": 1.2
   },
   {
     "id": 22,
@@ -102,7 +102,7 @@
     "address": "강원특별자치도 원주시 지정면 오크밸리1길 66",
     "sourceUrl": "https://www.vaunce.co.kr/",
     "imageUrl": "",
-    "distanceKm": 3.9
+    "distanceKm": 4.1
   },
   {
     "id": 26,
@@ -117,7 +117,7 @@
     "address": "강원특별자치도 원주시 지정면 지정로 912",
     "sourceUrl": "https://www.wonju.go.kr/tour/index.do",
     "imageUrl": "",
-    "distanceKm": 3.7
+    "distanceKm": 3.9
   },
   {
     "id": 7,
@@ -131,8 +131,8 @@
     "stayMinutes": 150,
     "address": "강원특별자치도 원주시 지정면 오크밸리2길 260",
     "sourceUrl": "http://www.museumsan.org/",
-    "imageUrl": "",
-    "distanceKm": 4.4
+    "imageUrl": "/images/7.jpg",
+    "distanceKm": 4.6
   },
   {
     "id": 12,
@@ -147,7 +147,7 @@
     "address": "강원특별자치도 원주시 지정면 구재로 66",
     "sourceUrl": "https://www.gmoa.kr/",
     "imageUrl": "",
-    "distanceKm": 2.9
+    "distanceKm": 3.0
   },
   {
     "id": 23,
@@ -162,37 +162,7 @@
     "address": "강원특별자치도 원주시 지정면 판대리 산1-1",
     "sourceUrl": "http://www.oakvalley.co.kr/",
     "imageUrl": "",
-    "distanceKm": 3.7
-  },
-  {
-    "id": 25,
-    "name": "스톤크릭",
-    "lat": 37.42154,
-    "lng": 127.83641,
-    "region": "ganhyeon",
-    "category": "cafe",
-    "rating": 4.4,
-    "ratingCount": 549,
-    "stayMinutes": 60,
-    "address": "강원특별자치도 원주시 지정면 지정로 1101",
-    "sourceUrl": "http://www.instagram.com/stonecreek_ae32",
-    "imageUrl": "",
-    "distanceKm": 5.1
-  },
-  {
-    "id": 16,
-    "name": "박가네추어탕",
-    "lat": 37.36124,
-    "lng": 127.88215,
-    "region": "ganhyeon",
-    "category": "food",
-    "rating": 4.3,
-    "ratingCount": 276,
-    "stayMinutes": 60,
-    "address": "강원특별자치도 원주시 지정면 지니기길 11",
-    "sourceUrl": "http://원주박가네추어탕.kr/",
-    "imageUrl": "",
-    "distanceKm": 4.8
+    "distanceKm": 3.9
   },
   {
     "id": 3,
@@ -207,22 +177,37 @@
     "address": "강원특별자치도 원주시 문막읍 동화골길 170",
     "sourceUrl": "https://www.wonju.go.kr/tour/index.do",
     "imageUrl": "",
-    "distanceKm": 5.6
+    "distanceKm": 5.4
   },
   {
-    "id": 2,
-    "name": "반계리 은행나무",
-    "lat": 37.31932,
-    "lng": 127.77886,
+    "id": 16,
+    "name": "박가네추어탕",
+    "lat": 37.36124,
+    "lng": 127.88215,
     "region": "ganhyeon",
-    "category": "nature",
-    "rating": 4.5,
-    "ratingCount": 1301,
-    "stayMinutes": 45,
-    "address": "강원특별자치도 원주시 문막읍 반계리 1496-1",
-    "sourceUrl": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_2_0&ccbaCpno=1363201670000",
+    "category": "food",
+    "rating": 4.3,
+    "ratingCount": 276,
+    "stayMinutes": 60,
+    "address": "강원특별자치도 원주시 지정면 지니기길 11",
+    "sourceUrl": "http://원주박가네추어탕.kr/",
     "imageUrl": "",
-    "distanceKm": 7.8
+    "distanceKm": 4.7
+  },
+  {
+    "id": 25,
+    "name": "스톤크릭",
+    "lat": 37.42154,
+    "lng": 127.83641,
+    "region": "ganhyeon",
+    "category": "cafe",
+    "rating": 4.4,
+    "ratingCount": 549,
+    "stayMinutes": 60,
+    "address": "강원특별자치도 원주시 지정면 지정로 1101",
+    "sourceUrl": "http://www.instagram.com/stonecreek_ae32",
+    "imageUrl": "",
+    "distanceKm": 5.2
   },
   {
     "id": 31,
@@ -237,7 +222,22 @@
     "address": "강원특별자치도 원주시 신림면 구학산로 1857",
     "sourceUrl": "http://www.wjcatholic.or.kr/shrine/view?ca=%EC%9A%A9%EC%86%8C%EB%A7%89",
     "imageUrl": "",
-    "distanceKm": 27.0
+    "distanceKm": 26.9
+  },
+  {
+    "id": 2,
+    "name": "반계리 은행나무",
+    "lat": 37.294212,
+    "lng": 127.788453,
+    "region": "ganhyeon",
+    "category": "nature",
+    "rating": 4.5,
+    "ratingCount": 1301,
+    "stayMinutes": 45,
+    "address": "강원특별자치도 원주시 문막읍 반계리 1496-1",
+    "sourceUrl": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_2_0&ccbaCpno=1363201670000",
+    "imageUrl": "/images/2.jpg",
+    "distanceKm": 9.7
   },
   {
     "id": 17,
@@ -252,7 +252,7 @@
     "address": "강원특별자치도 원주시 북원로2425번길 48",
     "sourceUrl": "https://www.wonju.go.kr/tour/sub.do?key=5612",
     "imageUrl": "",
-    "distanceKm": 9.3
+    "distanceKm": 9.1
   },
   {
     "id": 5,
@@ -267,7 +267,7 @@
     "address": "강원특별자치도 원주시 행구동 344-2",
     "sourceUrl": "https://www.wonju.go.kr/tour/index.do",
     "imageUrl": "",
-    "distanceKm": 16.3
+    "distanceKm": 16.2
   },
   {
     "id": 1,
@@ -281,7 +281,7 @@
     "stayMinutes": 180,
     "address": "강원특별자치도 원주시 소초면 무쇠점2길 26",
     "sourceUrl": "http://www.knps.or.kr/chiak",
-    "imageUrl": "",
+    "imageUrl": "/images/1.jpg",
     "distanceKm": 19.5
   },
   {
@@ -297,6 +297,6 @@
     "address": "강원특별자치도 원주시 신림면 소야1길 72",
     "sourceUrl": "https://pinocchioforest.modoo.at/?link=arf7tvag",
     "imageUrl": "",
-    "distanceKm": 30.7
+    "distanceKm": 30.6
   }
 ]
