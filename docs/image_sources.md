@@ -10,6 +10,12 @@
 |8:|구룡사|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/강원지사|
 |9:|박경리문학공원|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 박은경|
 |19:|소금산 그랜드밸리|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 김지호|
+|20:|소금산그랜드밸리 케이블카|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/홍정표 (사진번호 o1Xzbc)|
+|23:|오크밸리스노우파크|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 이범수 (사진번호 K28GKa)|
+|31:|용소막성당|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 박성근 (사진번호 jRHFWa)|
+|32:|소금산 울렁다리|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 김지호 (사진번호 RPJ26k)|
+|33:|소금산 스카이타워|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 김지호 (사진번호 HUBdye)|
+|34:|소금잔도|https://conlab.visitkorea.or.kr/|공공누리 제 1유형/한국관광공사 김지호 (사진번호 o0rQ9z)|
 | | | | |
 
 > 원본 출처와 이용 조건(저작권/공개 라이선스/서비스 이용약관)을 확인한 사진만 사용하세요.

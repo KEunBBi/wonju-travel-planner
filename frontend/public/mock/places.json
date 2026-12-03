@@ -11,7 +11,7 @@
     "stayMinutes": 60,
     "address": "강원특별자치도 원주시 지정면 소금산길 14",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
-    "imageUrl": "",
+    "imageUrl": "/images/32.jpg",
     "distanceKm": 1.5
   },
   {
@@ -26,7 +26,7 @@
     "stayMinutes": 45,
     "address": "강원특별자치도 원주시 지정면 간현리 산116-1",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
-    "imageUrl": "",
+    "imageUrl": "/images/34.jpg",
     "distanceKm": 1.3
   },
   {
@@ -41,7 +41,7 @@
     "stayMinutes": 45,
     "address": "강원특별자치도 원주시 지정면 소금산길 168",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
-    "imageUrl": "",
+    "imageUrl": "/images/33.jpg",
     "distanceKm": 1.4
   },
   {
@@ -56,7 +56,7 @@
     "stayMinutes": 90,
     "address": "강원특별자치도 원주시 지정면 지정로 317",
     "sourceUrl": "https://cms.wfmc.kr/web/lay1/S1T155C194/contents.do",
-    "imageUrl": "",
+    "imageUrl": "/images/20.jpg",
     "distanceKm": 1.1
   },
   {
@@ -161,7 +161,7 @@
     "stayMinutes": 180,
     "address": "강원특별자치도 원주시 지정면 판대리 산1-1",
     "sourceUrl": "http://www.oakvalley.co.kr/",
-    "imageUrl": "",
+    "imageUrl": "/images/23.jpg",
     "distanceKm": 3.9
   },
   {
@@ -221,7 +221,7 @@
     "stayMinutes": 45,
     "address": "강원특별자치도 원주시 신림면 구학산로 1857",
     "sourceUrl": "http://www.wjcatholic.or.kr/shrine/view?ca=%EC%9A%A9%EC%86%8C%EB%A7%89",
-    "imageUrl": "",
+    "imageUrl": "/images/31.jpg",
     "distanceKm": 26.9
   },
   {
